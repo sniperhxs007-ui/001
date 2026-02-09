@@ -1,0 +1,7 @@
+{
+  "name": "哨兵 OSINT 情报系统",
+  "description": "专业级开源情报（OSINT）与舆情监测平台，利用 Gemini AI 对全球社交媒体进行多语种趋势分析、情报合成与溯源研判。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
